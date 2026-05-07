@@ -1,0 +1,47 @@
+INFO: seeding the RNG with 1966156881
+INFO: Initializing backend 
+INFO: Simulation type: MD
+INFO: The generator will try to take into account bonded interactions by choosing distances between bonded neighbours no larger than 2.000000
+INFO: Converting temperature from Kelvin (300.000000 K) to simulation units (0.100000)
+INFO: Using different widths for major and minor grooves
+INFO: pid: 9005
+DEBUG: Debye-Huckel parameters: Q=0.054300, lambda_0=0.361646, lambda=0.511444, r_high=1.534332, cutoff=3.264295
+DEBUG: Debye-Huckel parameters: debye_huckel_RC=2.301498e+00, debye_huckel_B=2.993770e-03
+INFO: The Debye length at this temperature (0.100000) and salt concentration (0.500000) is 0.511444
+INFO: (Cells.cpp) N_cells_side: 31, 31, 31; rcut=3.3643, IS_MC: 0
+INFO: N: 13536, N molecules: 217
+INFO: Using randomly distributed velocities
+INFO: Initial kinetic energy: 4093.650195
+INFO: RELEASE: v3.7.0
+INFO: GIT COMMIT: c3e9f640
+INFO: COMPILED ON: 07/05/26
+           0         0.0000  -1.373049   0.302427  -1.070622 
+         100         0.1000  -1.360825   0.290116  -1.070709 
+         200         0.2000  -1.358418   0.287664  -1.070754 
+         300         0.3000  -1.354420   0.283703  -1.070717 
+         400         0.4000  -1.356244   0.285784  -1.070459 
+         500         0.5000  -1.354724   0.284398  -1.070326 
+         600         0.6000  -1.357085   0.286871  -1.070213 
+         700         0.7000  -1.360325   0.290310  -1.070015 
+         800         0.8000  -1.361367   0.291453  -1.069913 
+         900         0.9000  -1.364219   0.294431  -1.069788 
+        1000         1.0000  -1.362449   0.292623  -1.069826 
+
+INFO: Total Running Time: 46.4531 s, per step: 46.4531 ms
+INFO: Timings, in seconds, by Timer (total, own, spent in children)
+> SimBackend                         46.453 (100.0%)        0.000 (  0.0%)       46.453 (100.0%)
+***> Lists                            1.188 (  2.6%)        1.188 (  2.6%)        0.000 (  0.0%)
+***> Thermostat                       0.000 (  0.0%)        0.000 (  0.0%)        0.000 (  0.0%)
+***> Forces                          42.500 ( 91.5%)       42.500 ( 91.5%)        0.000 (  0.0%)
+***> First Step                       0.984 (  2.1%)        0.984 (  2.1%)        0.000 (  0.0%)
+***> Observables                      1.781 (  3.8%)        1.781 (  3.8%)        0.000 (  0.0%)
+
+INFO: END OF THE SIMULATION, everything went OK!
+INFO: Lists updated 28 times (every ~35.714286 steps)
+INFO: Aggregated I/O statistics (set debug=1 for file-wise information)
+	 17.775 MB written to files
+	682.000  B written to stdout/stderr
+	For a total of    0.383 MB/s
+
+Please cite at least the following publication for any work that uses the oxDNA simulation package
+  * E. Poppleton et al., J. Open Source Softw. 8, 4693 (2023), DOI: 10.21105/joss.04693

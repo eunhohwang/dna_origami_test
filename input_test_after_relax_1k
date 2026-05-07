@@ -1,0 +1,26 @@
+backend = CPU
+sim_type = MD
+
+interaction_type = DNA2
+salt_concentration = 0.5
+T = 300K
+
+topology = 24_helix_rectangle.sc.top
+conf_file = md_relaxed_10k.dat
+
+steps = 1000
+dt = 0.001
+verlet_skin = 0.05
+
+refresh_vel = true
+thermostat = brownian
+newtonian_steps = 103
+diff_coeff = 2.5
+
+time_scale = linear
+trajectory_file = trajectory_after_relax_1k.dat
+energy_file = energy_after_relax_1k.dat
+lastconf_file = last_conf_after_relax_1k.dat
+print_conf_interval = 500
+print_energy_every = 100
+restart_step_counter = true
